@@ -81,7 +81,7 @@ Measured on the supplied file: **2,240 rows × 29 columns before and after**; **
 
 ## GitHub
 
-Create a new public or private repository named `Task-1-Data-Cleaning`, then from this folder:
+This project is being published to [Vallabh-2946/Task-1-Data-Cleaning](https://github.com/Vallabh-2946/Task-1-Data-Cleaning). The repository is public. To push future local changes from a clone:
 
 ```powershell
 git init
@@ -92,4 +92,4 @@ git remote add origin https://github.com/<your-username>/Task-1-Data-Cleaning.gi
 git push -u origin main
 ```
 
-Review the remote and repository visibility before pushing. No repository has been created or pushed by this project.
+The raw dataset is listed as CC0 Public Domain on its Kaggle page. The included raw CSV came from the supplied archive and is small enough for the repository. Review dataset attribution and source terms if redistributing it elsewhere.
