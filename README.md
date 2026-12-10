@@ -81,15 +81,19 @@ Measured on the supplied file: **2,240 rows × 29 columns before and after**; **
 
 ## GitHub
 
-This project is being published to [Vallabh-2946/Task-1-Data-Cleaning](https://github.com/Vallabh-2946/Task-1-Data-Cleaning). The repository is public. To push future local changes from a clone:
+This project is published at [Vallabh-2946/Task-1-Data-Cleaning](https://github.com/Vallabh-2946/Task-1-Data-Cleaning). The repository is public. To get a local copy:
 
 ```powershell
-git init
+git clone https://github.com/Vallabh-2946/Task-1-Data-Cleaning.git
+cd Task-1-Data-Cleaning
+```
+
+After making changes in the clone, commit and push them with:
+
+```powershell
 git add .
-git commit -m "Complete data cleaning internship task"
-git branch -M main
-git remote add origin https://github.com/<your-username>/Task-1-Data-Cleaning.git
-git push -u origin main
+git commit -m "Describe your change"
+git push
 ```
 
 The raw dataset is listed as CC0 Public Domain on its Kaggle page. The included raw CSV came from the supplied archive and is small enough for the repository. Review dataset attribution and source terms if redistributing it elsewhere.
